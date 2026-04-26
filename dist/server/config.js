@@ -34,9 +34,9 @@ export function normalizeZaiClaudeConfig(config) {
         ...config,
         command: typeof config.command === "string" && config.command.trim() ? config.command : "claude",
         model: typeof config.model === "string" && config.model.trim() ? config.model : ZAI_DEFAULT_MODEL,
-        timeoutSec: typeof config.timeoutSec === "number" && config.timeoutSec > 0 ? config.timeoutSec : 1200,
+        timeoutSec: typeof config.timeoutSec === "number" && config.timeoutSec > 0 ? config.timeoutSec : 2400,
         graceSec: typeof config.graceSec === "number" && config.graceSec > 0 ? config.graceSec : 30,
-        maxTurnsPerRun: typeof config.maxTurnsPerRun === "number" && config.maxTurnsPerRun > 0 ? config.maxTurnsPerRun : 40,
+        maxTurnsPerRun: typeof config.maxTurnsPerRun === "number" && config.maxTurnsPerRun > 0 ? config.maxTurnsPerRun : 120,
         dangerouslySkipPermissions: typeof config.dangerouslySkipPermissions === "boolean" ? config.dangerouslySkipPermissions : true,
         env
     };
@@ -60,14 +60,14 @@ export const configSchema = {
             key: "timeoutSec",
             label: "Timeout seconds",
             type: "number",
-            default: 1200,
-            hint: "Adapter-level process timeout. Use 1200 for GLM coding runs."
+            default: 2400,
+            hint: "Adapter-level process timeout. Use 2400 for longer GLM coding runs."
         },
         {
             key: "maxTurnsPerRun",
             label: "Max turns per run",
             type: "number",
-            default: 40,
+            default: 120,
             hint: "Claude Code --max-turns. Keep high enough for Paperclip tasks."
         },
         {

@@ -19,9 +19,9 @@ Required fields:
 
 Defaulted fields:
 - command: claude
-- timeoutSec: 1200
+- timeoutSec: 2400
 - graceSec: 30
-- maxTurnsPerRun: 40
+- maxTurnsPerRun: 120
 - dangerouslySkipPermissions: true
 - env.ANTHROPIC_BASE_URL: https://api.z.ai/api/anthropic
 - env.API_TIMEOUT_MS: 3000000

@@ -8,6 +8,8 @@ pointing Claude Code at Z.ai's Anthropic-compatible endpoint for GLM models.
 - Type: `zai_claude_local`
 - Default command: `claude`
 - Default model: `glm-5.1`
+- Default timeout: `2400` seconds
+- Default max turns: `120`
 - Default endpoint: `https://api.z.ai/api/anthropic`
 
 The adapter reads `ANTHROPIC_AUTH_TOKEN` from Paperclip adapter env when set.
